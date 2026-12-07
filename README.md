@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo-footer.jpeg." alt="Archivio d’Astana" width="420">
+  <img src="logo-footer.jpeg" alt="Archivio d’Astana" width="420">
 </p>
 
 <p align="center"><b>Школьная цифровая библиотека: классику читаем онлайн целиком, остальные книги бронируем с телефона.</b></p>
